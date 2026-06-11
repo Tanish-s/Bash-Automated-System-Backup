@@ -1,0 +1,15 @@
+# Backup archives
+backups/
+
+# Log files
+backup-logs/
+
+# Test restore directory
+restore/
+
+# Temporary archive
+backup.tar.gz
+
+# Vim swap files
+*.swp
+*.swo
